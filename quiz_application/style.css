@@ -1,0 +1,182 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #121212;
+    color: #e0e0e0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    background-color: #1e1e1e;
+    padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.7);
+    width: 100%;
+    max-width: 600px;
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 25px;
+    font-size: 2.5rem;
+    color: #ffffff;
+    letter-spacing: 2px;
+}
+
+#quiz-container {
+    margin-top: 20px;
+}
+
+.hidden {
+    display: none;
+}
+
+#question-container, #result-container {
+    margin-top: 15px;
+}
+
+#question-text {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    color: #ffffff;
+}
+
+#choices-list {
+    list-style: none;
+    padding: 0;
+}
+
+/* Improved list item styles */
+#choices-list li {
+    background-color: #4039a7;
+    margin: 10px 0;
+    padding: 15px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease, box-shadow 0.3s ease, transform 0.2s ease;
+    user-select: none;
+    border: 1.5px solid transparent;
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+/* Hover and focus effect */
+#choices-list li:hover,
+#choices-list li:focus {
+    background-color: #593a7a; /* Slightly lighter purple */
+    outline: none;
+    color: #00e5ff;            /* Brighter cyan */
+    border-color: #00ccff;
+    box-shadow: 0 4px 8px rgba(0, 204, 255, 0.4);
+    transform: translateY(-3px);
+}
+
+/* Selected item styling */
+#choices-list li.selected {
+    background-color: #00ccff;
+    color: #121212;
+    font-weight: 700;
+    border-color: #0099cc;
+    box-shadow: 0 6px 12px rgba(0, 204, 255, 0.7);
+    transform: scale(1.05);
+    transition: background-color 0.3s ease, box-shadow 0.3s ease, transform 0.2s ease;
+}
+
+/* Disabled state */
+#choices-list li.disabled {
+    cursor: not-allowed;
+    opacity: 0.6;
+    box-shadow: none;
+    transform: none;
+}
+
+/* Buttons styling */
+button {
+    background-color: #00ccff;
+    color: #121212;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 25px;
+    font-size: 1rem;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: background-color 0.3s ease;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+button:hover {
+    background-color: #0099cc;
+}
+
+button:focus {
+    outline: 2px solid #0099cc;
+    outline-offset: 2px;
+}
+
+/* Specific buttons styling */
+#start-btn {
+    background-color: #00aaff;
+}
+
+#start-btn:hover {
+    background-color: #0088cc;
+}
+
+#next-btn {
+    background-color: #00cc99;
+}
+
+#next-btn:hover {
+    background-color: #009973;
+}
+
+#restart-btn {
+    background-color: #ff5555;
+    color: #fff;
+}
+
+#restart-btn:hover {
+    background-color: #cc4444;
+}
+
+/* Score paragraph */
+#score {
+    font-size: 2rem;
+    color: #00ccff;
+    margin-top: 10px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 480px) {
+    .container {
+        padding: 20px 25px;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+
+    #question-text {
+        font-size: 1.25rem;
+    }
+
+    button {
+        width: 100%;
+        padding: 12px 0;
+    }
+
+    #choices-list li {
+        padding: 12px 15px;
+        font-size: 1rem;
+    }
+}

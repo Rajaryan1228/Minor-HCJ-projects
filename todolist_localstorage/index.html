@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TO DO LIST</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="main-wrapper">
+    <div class="box">
+      <h1>TO DO LIST</h1>
+
+      <div class="input-group">
+        <input type="text" id="todo-input" placeholder="Add task..." maxlength="50" />
+      </div>
+
+      <div class="input-group">
+        <input type="text" id="todo-desc" placeholder="Add description (50-70 chars)" maxlength="70" />
+      </div>
+
+      <div class="input-group">
+        <input type="datetime-local" id="todo-deadline" />
+        <select id="priority-select">
+          <option value="medium" selected>Medium</option>
+          <option value="low">Low</option>
+          <option value="high">High</option>
+        </select>
+        <button id="add-task-btn">+</button>
+      </div>
+
+      <ul id="todo-list"></ul>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
